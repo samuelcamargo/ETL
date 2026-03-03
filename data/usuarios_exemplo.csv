@@ -1,0 +1,31 @@
+id,nome,email,idade,cidade,profissao,data_cadastro,valor_gasto,ultima_compra,comentario
+1,Maria Silva,maria.silva@email.com,28,São Paulo,Desenvolvedora,2024-01-15,1250.00,2024-02-20,Ótimo atendimento
+2,João Santos,joao.santos@gmail.com,35,Rio de Janeiro,Analista,2024-02-01,890.50,2024-03-01,Produto chegou rápido
+3,Ana Oliveira,ana.oliveira@empresa.com,42,Belo Horizonte,Gerente,2024-01-20,2100.00,2024-02-28,Recomendo
+4,Pedro Costa,pedro.costa@email.com,24,Curitiba,Estudante,2024-03-10,150.00,,Primeira compra
+5,Carla Mendes,carla.m@hotmail.com,31,Porto Alegre,Designer,2024-02-15,760.00,2024-03-05,Custo benefício bom
+6,Lucas Ferreira,lucas.f@gmail.com,29,Brasília,Consultor,2024-01-05,3400.00,2024-03-10,Excelente
+7,Juliana Rocha,juliana.rocha@email.com,38,Salvador,Arquiteta,2024-02-20,1100.00,2024-02-25,
+8,Rafael Lima,rafael.lima@empresa.com,27,Fortaleza,Engenheiro,2024-03-01,520.00,,Aguardando entrega
+9,Fernanda Souza,fernanda.s@outlook.com,45,Recife,Professora,2024-01-25,430.00,2024-02-10,Atendimento demorou
+10,Bruno Alves,bruno.alves@gmail.com,33,Manaus,Analista de Dados,2024-02-05,1890.00,2024-03-08,Muito satisfeito
+11,Patrícia Gomes,patricia.g@email.com,26,Belém,Marketing,2024-03-12,280.00,,Novo cliente
+12,Gabriel Martins,gabriel.m@gmail.com,40,Goiânia,Médico,2024-01-18,950.00,2024-02-15,Qualidade boa
+13,Amanda Ribeiro,amanda.r@empresa.com,22,Campinas,Estagiária,2024-03-08,120.00,,Preço acessível
+14,Ricardo Nunes,ricardo.nunes@email.com,36,Sorocaba,Contador,2024-02-28,670.00,2024-03-02,Entrega no prazo
+15,Mariana Dias,mariana.d@gmail.com,30,Santos,Advogada,2024-01-30,1450.00,2024-03-01,Profissional
+16,Thiago Carvalho,thiago.c@hotmail.com,44,Vitória,Empresário,2024-02-10,3200.00,2024-03-09,Serviço premium
+17,Letícia Pinto,leticia.pinto@email.com,23,Natal,Jornalista,2024-03-15,390.00,,Boa experiência
+18,Diego Rodrigues,diego.r@gmail.com,37,Florianópolis,DevOps,2024-01-12,1680.00,2024-02-22,Tudo certo
+19,Camila Teixeira,camila.t@empresa.com,41,Maceió,Coordenadora,2024-02-25,820.00,2024-03-04,Reclamar da embalagem
+20,Gustavo Barbosa,gustavo.b@email.com,25,Aracaju,Programador,2024-03-06,540.00,,Produto correto
+21,Isabela Castro,isabela.castro@gmail.com,39,Cuiabá,Dentista,2024-01-22,1120.00,2024-02-18,Recomendo muito
+22,André Pereira,andre.pereira@email.com,32,João Pessoa,Gestor,2024-02-08,730.00,2024-03-07,Normal
+23,Larissa Oliveira,larissa.o@outlook.com,28,Teresina,UX Designer,2024-03-11,410.00,,Ainda não usei
+24,Felipe Araújo,felipe.a@gmail.com,46,Palmas,Director,2024-01-08,2500.00,2024-03-06,Top
+25,Vanessa Lima,vanessa.lima@empresa.com,27,Belém,Analista,2024-02-18,590.00,2024-02-28,Poderia ser melhor
+26,Rodrigo Souza,rodrigo.s@email.com,34,São Luís,Gerente de Projeto,2024-03-03,1380.00,,Ótimo
+27,Bruna Costa,bruna.costa@gmail.com,21,Macapá,Estudante,2024-03-14,95.00,,Barato
+28,Leonardo Santos,leonardo.s@hotmail.com,43,Boa Vista,Consultor,2024-01-28,1760.00,2024-03-10,Atendimento excelente
+29,Beatriz Ferreira,beatriz.f@email.com,29,Porto Velho,Enfermeira,2024-02-22,480.00,2024-03-01,Rápido
+30,Matheus Almeida,matheus.a@gmail.com,31,Rio Branco,Engenheiro Civil,2024-03-09,920.00,,Conforme esperado

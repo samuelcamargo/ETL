@@ -1,0 +1,4 @@
+# ETL com IA - Dependências
+pandas>=2.0.0
+python-dotenv>=1.0.0
+google-generativeai>=0.8.0
